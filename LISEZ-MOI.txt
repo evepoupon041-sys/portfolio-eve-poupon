@@ -9,7 +9,7 @@ LES PAGES
 - index.html ............ accueil (à propos, parcours, réalisations, compétences, contact)
 - passions.html ......... photos de vos passions
 - Une page par catégorie de réalisations :
-  videos.html (Montage), affiches-perso.html (Créations Canva)
+  videos.html (Montage), affiches-perso.html (Créations Canva), ux-figma.html (UX · Figma)
 
 LES EFFETS
 - Écran de chargement avec compteur : uniquement à la première visite
