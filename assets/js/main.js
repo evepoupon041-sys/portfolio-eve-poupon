@@ -324,7 +324,7 @@
   const bar = $('.progress');
   const intro = $('.intro');
   const I = intro && {
-    cover: $$('.intro-cover, .cover-reveal', intro), zooms: $$('.zoom', intro), kick: $$('.cover-kicker, .intro-hint', intro),
+    cover: $$('.intro-cover, .cover-reveal, .cover-name', intro), zooms: $$('.zoom', intro), kick: $$('.cover-kicker, .intro-hint', intro),
     scene: $$('.scene', intro), text: $$('.scene-text', intro), photo: $$('.portrait-wrap', intro), o: { x: 0, y: 0 }
   };
   const timelines = $$('.timeline').map(t => ({ t, fill: $('.timeline-fill', t), steps: $$('.step', t) }));
