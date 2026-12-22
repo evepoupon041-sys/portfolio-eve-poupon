@@ -182,8 +182,8 @@ section{position:relative}
 .cover-reveal{position:absolute;inset:0;z-index:4}
 .cover-reveal .cover-svg{z-index:1}
 .cover-reveal .cover-kicker{color:var(--brume)}
-/* Nom en bas de l'écran d'entrée */
-.cover-name{position:absolute;left:0;right:0;bottom:1.7rem;z-index:5;text-align:center;font-family:var(--f-title);font-weight:600;font-size:clamp(.95rem,1.5vw,1.15rem);letter-spacing:.3em;color:var(--rose);pointer-events:none}
+/* Nom sous le titre de l'écran d'entrée (top positionné en JS, juste sous « Mon portfolio ») */
+.cover-name{position:absolute;left:0;right:0;top:60%;bottom:auto;z-index:5;text-align:center;font-family:var(--f-title);font-weight:600;font-size:clamp(.95rem,1.5vw,1.15rem);letter-spacing:.3em;color:var(--rose);pointer-events:none}
 /* Bulle liquide : calques inversés révélés sous la souris */
 .scene{z-index:1}
 .reveal-layer{pointer-events:none;clip-path:circle(0px at 50% 50%);overflow:hidden;background:var(--marine)!important}

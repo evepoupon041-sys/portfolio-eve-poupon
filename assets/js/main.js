@@ -329,6 +329,8 @@
     try { const b = texts[0].getBBox(); I.o.x = b.x + b.width / 2; } catch (err) { I.o.x = w / 2; }
     I.o.y = h / 2;
     $$('.cover-kicker', intro).forEach(k => { k.style.top = `${h / 2 - fs * .62 - 40}px`; });
+    // nom « Eve Poupon » juste en dessous du titre, avec un petit écart
+    $$('.cover-name', intro).forEach(n => { n.style.top = `${h / 2 + fs * .62 + 14}px`; });
   }
   function layout() {
     coverLayout();
