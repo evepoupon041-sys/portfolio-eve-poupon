@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://evepoupon.vercel.app/sitemap.xml

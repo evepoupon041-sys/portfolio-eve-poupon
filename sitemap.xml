@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Plan du site pour Google. Quand vous ajoutez une page, copiez un bloc <url> et changez l'adresse. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://evepoupon.vercel.app/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://evepoupon.vercel.app/videos.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://evepoupon.vercel.app/affiches-perso.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://evepoupon.vercel.app/affiches-ecole.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://evepoupon.vercel.app/site-internet.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://evepoupon.vercel.app/passions.html</loc><lastmod>2026-12-14</lastmod></url>
+</urlset>
