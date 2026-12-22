@@ -246,6 +246,24 @@
     root.classList.add('leaving');
     setTimeout(() => { location.href = a.href; }, 700);
   });
+  // Téléchargements (CV…) : jamais interceptés par la transition de page, forcés via blob
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[download]');
+    if (!a || e.metaKey || e.ctrlKey) return;
+    e.preventDefault(); e.stopPropagation();
+    const url = a.getAttribute('href');
+    const name = a.getAttribute('download') || url.split('/').pop();
+    fetch(url, { cache: 'no-store' })
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+      .then(b => {
+        const u = URL.createObjectURL(b);
+        const tmp = document.createElement('a');
+        tmp.href = u; tmp.download = name; tmp.rel = 'noopener';
+        document.body.appendChild(tmp); tmp.click(); tmp.remove();
+        setTimeout(() => URL.revokeObjectURL(u), 5000);
+      })
+      .catch(() => { const w = window.open(url, '_blank'); if (!w) location.href = url; });
+  }, true);
 
   /* ---------- 5. Texte mot par mot, couleur de fond, apparitions ---------- */
   const wordBlocks = $$('[data-words]').map(el => {
