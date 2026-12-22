@@ -9,8 +9,7 @@ LES PAGES
 - index.html ............ accueil (à propos, parcours, réalisations, compétences, contact)
 - passions.html ......... photos de vos passions
 - Une page par catégorie de réalisations :
-  videos.html, affiches-perso.html (Créations Canva), affiches-ecole.html (Projets école),
-  site-internet.html
+  videos.html (Montage), affiches-perso.html (Créations Canva)
 
 LES EFFETS
 - Écran de chargement avec compteur : uniquement à la première visite
@@ -35,11 +34,7 @@ en gardant EXACTEMENT le même nom de fichier et le même dossier :
 - images/accueil/eve-detouree.png .............. photo détourée (fond transparent, PNG)
 - images/videos/couverture.jpg ................. image de la catégorie (carte de l'accueil + haut de page)
 - images/videos/projet-1.jpg ................... aperçu de la vidéo 1 (etc.)
-- images/affiches-perso/projet-1-a.jpg ........ visuels réseaux sociaux (format carré ou 4:5)
-- images/affiches-perso/projet-2-a.jpg ........ affiches (format A4 / A3 en hauteur)
-- images/affiches-ecole/projet-1-a.jpg ........ visuels de vos projets d'école
-- images/site-internet/projet-1-ordinateur.jpg et projet-1-mobile.jpg :
-  capture de la page ENTIÈRE du site (elle défile au survol)
+- images/affiches-perso/crea-1.jpg, crea-2.jpg, crea-3.jpg ... vos créations Canva (affiches, flyers, logos)
 - images/passions/... ......................... vos photos de passions
 - images/partage/*.jpg ......................... vignettes de partage (1200 x 630 px, pour LinkedIn)
 - images/logos/logo-digitalcampus-couleur.png / logo-digitalcampus.png :
