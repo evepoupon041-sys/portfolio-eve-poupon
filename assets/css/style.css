@@ -963,3 +963,9 @@ body[data-theme="marine"] .fact .logo-white{opacity:1}
   .vfull-media video{transform:none}
   .vfull-cap{opacity:1}
 }
+
+/* Passions : lien plus voyant dans la nav (pastille kaki) */
+.nav ul a[href="passions.html"]{background:var(--kaki);color:var(--brume)!important;padding:.4rem 1rem;border-radius:999px;font-weight:600}
+.nav ul a[href="passions.html"]:hover{background:var(--roi)}
+/* Bouton « Découvrir mes passions » plus visible */
+a.btn[href="passions.html"]{box-shadow:0 0 0 3px var(--pervenche),0 14px 30px -12px rgba(78,70,52,.5);font-weight:700}
