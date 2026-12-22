@@ -228,7 +228,7 @@
   });
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href]');
-    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank') return;
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
     const url = new URL(a.href, location.href);
     if (url.protocol !== location.protocol || url.host !== location.host) return;
     const page = p => p.replace(/index\.html$/, '');
