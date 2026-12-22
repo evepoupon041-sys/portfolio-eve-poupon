@@ -198,7 +198,7 @@ section{position:relative}
 .portrait.is-hover img{transform:scale(1.05)}
 .scene h1.is-hover::after{transform:scaleX(1)}
 /* Fond "peinture liquide" à l'intérieur de la bulle (images/accueil/peinture-liquide.svg) */
-.fluid{position:absolute;inset:-30%;z-index:0;background:url("../../images/accueil/peinture-liquide.svg") center/700px 700px repeat;animation:fluid 28s ease-in-out infinite alternate}
+.fluid{position:absolute;inset:-30%;z-index:0;opacity:.85;background:url("../../images/accueil/peinture-liquide.svg") center/700px 700px repeat;animation:fluid 28s ease-in-out infinite alternate}
 @keyframes fluid{0%{transform:translate(0,0) scale(1) rotate(0)}50%{transform:translate(6%,-5%) scale(1.15) rotate(8deg)}100%{transform:translate(-5%,6%) scale(1.05) rotate(-6deg)}}
 /* Halo qui suit la souris */
 .halo{position:absolute;left:0;top:0;width:46vmax;height:46vmax;margin:-23vmax 0 0 -23vmax;border-radius:50%;z-index:0;pointer-events:none;
